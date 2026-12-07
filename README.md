@@ -19,6 +19,12 @@ In-game singleplayer **Trainer** for **Dirt Town**, powered by **DirtTown ModLoa
 - **Native Game HUD & Compact HUD:** Optional compact corner overlay and live per-widget native HUD manager (auto-updating `Visible` / `Hidden` / `Hidden (Mod)` / `Hidden (All)` list + instant **Hide/Show all native HUD** photo-mode toggle).
 - **Gear-Icon Settings (`dt.config`):** Configure hotkeys and HUD options directly inside **MODS** or **ESC → MODS**.
 
+### Vehicle tuning, credits, and HUD
+
+| Live drivetrain tuning | Site economy and credits | HUD controls |
+| --- | --- | --- |
+| ![Live drivetrain tuning](assets/trainer_drivetrain.png) | ![Site economy and credit controls](assets/trainer_credits.png) | ![Compact telemetry and native HUD controls](assets/trainer_hud.png) |
+
 ## Installation
 
 1. Install [**DirtTown ModLoader**](https://github.com/masterknack/DirtTown-ModLoader/releases) (`v0.8.12+` or `v0.8.13+`).
